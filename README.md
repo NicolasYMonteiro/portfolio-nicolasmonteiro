@@ -26,12 +26,14 @@ npm run preview
 ## Deploy no Vercel
 
 1. Conectar repositório ou fazer deploy da pasta `portfólio web`
-2. **Root Directory:** `portfólio web`
-3. **Build Command:** `npm run build`
-4. **Output Directory:** `dist`
-5. Framework Preset: Vite
+2. **Root Directory:** `portfólio web` (se repo monorepo) ou `.` (se repo só do portfólio)
+3. **Framework Preset:** **Vite** — não Next.js
+4. **Build Command:** `npm run build`
+5. **Output Directory:** `dist`
 
-O arquivo [`vercel.json`](vercel.json) já configura rewrite SPA.
+O arquivo [`vercel.json`](vercel.json) força `framework: vite` e rewrite SPA.
+
+> Se o deploy falhar com *"No Next.js version detected"*, vá em **Project Settings → General → Framework Preset** e altere de Next.js para **Vite** (ou Other).
 
 ### Variáveis de ambiente (opcional)
 
